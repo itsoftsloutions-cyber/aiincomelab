@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-05T14:26:53.360Z",
-      "event": "published",
-      "slug": "ai-productivity-workflow-do-8-hours-of-work-in-3-2026-10-05",
-      "title": "AI Productivity Workflow: Do 8 Hours of Work in 3: Updated Guide for 2026",
-      "date": "2026-10-05",
-      "cursor": 819
-    },
-    {
       "at": "2026-10-05T22:34:17.079Z",
       "event": "published",
       "slug": "best-free-ai-tools-you-can-use-today-2026-10-05",
@@ -1599,6 +1591,14 @@
       "title": "How to Make $30-$50/Day with AI: Minimum Income Guide for Beginners: Updated Guide for 2026",
       "date": "2026-11-30",
       "cursor": 1018
+    },
+    {
+      "at": "2026-12-01T06:43:48.598Z",
+      "event": "published",
+      "slug": "5-ai-methods-that-pay-20-100-day-real-earnings-data-2026-12-01",
+      "title": "5 AI Methods That Pay $20-$100/Day (Real Earnings Data): Updated Guide for 2026",
+      "date": "2026-12-01",
+      "cursor": 1019
     }
   ]
 }
