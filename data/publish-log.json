@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-07T01:28:24.954Z",
-      "event": "published",
-      "slug": "google-adsense-approval-a-complete-beginner-guide-2026-10-07",
-      "title": "Google AdSense Approval: A Complete Beginner Guide: Updated Guide for 2026",
-      "date": "2026-10-07",
-      "cursor": 824
-    },
-    {
       "at": "2026-10-07T08:34:08.954Z",
       "event": "published",
       "slug": "seo-for-beginners-how-to-rank-your-first-blog-post-on-google-2026-10-07",
@@ -1599,6 +1591,14 @@
       "title": "AI Productivity Workflow: Do 8 Hours of Work in 3: Updated Guide for 2026",
       "date": "2026-12-04",
       "cursor": 1023
+    },
+    {
+      "at": "2026-12-05T00:51:52.947Z",
+      "event": "published",
+      "slug": "best-free-ai-tools-you-can-use-today-2026-12-05",
+      "title": "Best Free AI Tools You Can Use Today: Updated Guide for 2026",
+      "date": "2026-12-05",
+      "cursor": 1024
     }
   ]
 }
