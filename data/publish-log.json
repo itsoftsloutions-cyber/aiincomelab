@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-07T08:34:08.954Z",
-      "event": "published",
-      "slug": "seo-for-beginners-how-to-rank-your-first-blog-post-on-google-2026-10-07",
-      "title": "SEO for Beginners: How to Rank Your First Blog Post on Google: Updated Guide for 2026",
-      "date": "2026-10-07",
-      "cursor": 825
-    },
-    {
       "at": "2026-10-07T17:24:27.491Z",
       "event": "published",
       "slug": "best-ai-tools-for-passive-income-in-2026-2026-10-07",
@@ -1599,6 +1591,14 @@
       "title": "Best Free AI Tools You Can Use Today: Updated Guide for 2026",
       "date": "2026-12-05",
       "cursor": 1024
+    },
+    {
+      "at": "2026-12-05T10:34:10.802Z",
+      "event": "published",
+      "slug": "ai-affiliate-marketing-a-beginner-s-playbook-2026-12-05",
+      "title": "AI Affiliate Marketing: A Beginner's Playbook: Updated Guide for 2026",
+      "date": "2026-12-05",
+      "cursor": 1025
     }
   ]
 }
