@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-08T19:52:19.928Z",
-      "event": "published",
-      "slug": "midjourney-for-beginners-create-and-sell-ai-art-2026-10-08",
-      "title": "Midjourney for Beginners: Create and Sell AI Art: Updated Guide for 2026",
-      "date": "2026-10-08",
-      "cursor": 830
-    },
-    {
       "at": "2026-10-09T00:17:16.009Z",
       "event": "published",
       "slug": "email-marketing-with-ai-build-a-list-and-earn-1-per-subscriber-2026-10-09",
@@ -1599,6 +1591,14 @@
       "title": "SEO for Beginners: How to Rank Your First Blog Post on Google: Updated Guide for 2026",
       "date": "2026-12-06",
       "cursor": 1029
+    },
+    {
+      "at": "2026-12-07T03:21:43.177Z",
+      "event": "published",
+      "slug": "best-ai-tools-for-passive-income-in-2026-2026-12-07",
+      "title": "Best AI Tools for Passive Income in 2026: Updated Guide for 2026",
+      "date": "2026-12-07",
+      "cursor": 1030
     }
   ]
 }
