@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-11T18:48:31.375Z",
-      "event": "published",
-      "slug": "print-on-demand-with-ai-design-products-without-any-skills-2026-10-11",
-      "title": "Print on Demand with AI: Design Products Without Any Skills: Updated Guide for 2026",
-      "date": "2026-10-11",
-      "cursor": 841
-    },
-    {
       "at": "2026-10-11T23:37:14.261Z",
       "event": "published",
       "slug": "how-to-create-and-sell-an-ai-course-online-for-2026-10-11",
@@ -1599,6 +1591,14 @@
       "title": "How to Make Money with AI on Fiverr in 2026: Updated Guide for 2026",
       "date": "2026-12-13",
       "cursor": 1040
+    },
+    {
+      "at": "2026-12-13T23:43:04.591Z",
+      "event": "published",
+      "slug": "ai-writing-tools-compared-which-one-actually-helps-you-rank-2026-12-13",
+      "title": "AI Writing Tools Compared: Which One Actually Helps You Rank?: Updated Guide for 2026",
+      "date": "2026-12-13",
+      "cursor": 1041
     }
   ]
 }
