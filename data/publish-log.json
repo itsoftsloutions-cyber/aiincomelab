@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-14T18:31:31.781Z",
-      "event": "published",
-      "slug": "google-search-console-for-bloggers-the-complete-guide-2026-10-14",
-      "title": "Google Search Console for Bloggers: The Complete Guide: Updated Guide for 2026",
-      "date": "2026-10-14",
-      "cursor": 852
-    },
-    {
       "at": "2026-10-14T23:09:21.259Z",
       "event": "published",
       "slug": "how-to-earn-money-from-instagram-with-ai-in-2026-2026-10-14",
@@ -1599,6 +1591,14 @@
       "title": "AI Resume Builder: Get More Interviews with AI-Optimized CVs: Updated Guide for 2026",
       "date": "2026-12-18",
       "cursor": 1051
+    },
+    {
+      "at": "2026-12-18T12:31:31.249Z",
+      "event": "published",
+      "slug": "notion-ai-vs-chatgpt-which-is-better-for-productivity-2026-12-18",
+      "title": "Notion AI vs ChatGPT: Which Is Better for Productivity?: Updated Guide for 2026",
+      "date": "2026-12-18",
+      "cursor": 1052
     }
   ]
 }
