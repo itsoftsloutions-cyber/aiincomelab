@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-17T00:23:04.175Z",
-      "event": "published",
-      "slug": "how-to-use-perplexity-ai-for-research-and-content-creation-2026-10-17",
-      "title": "How to Use Perplexity AI for Research and Content Creation: Updated Guide for 2026",
-      "date": "2026-10-17",
-      "cursor": 863
-    },
-    {
       "at": "2026-10-17T06:51:56.320Z",
       "event": "published",
       "slug": "ai-automation-tools-for-small-business-save-15-hours-per-week-2026-10-17",
@@ -1599,6 +1591,14 @@
       "title": "Best Grammarly Alternatives in 2026 (Free and Paid): Updated Guide for 2026",
       "date": "2026-12-20",
       "cursor": 1062
+    },
+    {
+      "at": "2026-12-20T23:26:13.520Z",
+      "event": "published",
+      "slug": "how-to-use-ai-to-grow-your-business-to-000-month-2026-12-20",
+      "title": "How to Use AI to Grow Your Business to ,000/Month: Updated Guide for 2026",
+      "date": "2026-12-20",
+      "cursor": 1063
     }
   ]
 }
