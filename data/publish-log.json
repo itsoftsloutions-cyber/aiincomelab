@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-18T18:35:24.002Z",
-      "event": "published",
-      "slug": "ai-affiliate-marketing-a-beginner-s-playbook-2026-10-18",
-      "title": "AI Affiliate Marketing: A Beginner's Playbook: Updated Guide for 2026",
-      "date": "2026-10-18",
-      "cursor": 872
-    },
-    {
       "at": "2026-10-18T22:23:00.067Z",
       "event": "published",
       "slug": "chatgpt-vs-claude-vs-gemini-which-ai-is-best-for-making-money-2026-10-18",
@@ -1599,6 +1591,14 @@
       "title": "How to Hit $50/Day Minimum Online Income with AI in Your First Month: Updated Guide for 2026",
       "date": "2026-12-23",
       "cursor": 1071
+    },
+    {
+      "at": "2026-12-23T18:56:35.893Z",
+      "event": "published",
+      "slug": "best-ai-tools-to-make-money-online-in-2026-2026-12-23",
+      "title": "Best AI Tools to Make Money Online in 2026: Updated Guide for 2026",
+      "date": "2026-12-23",
+      "cursor": 1072
     }
   ]
 }
