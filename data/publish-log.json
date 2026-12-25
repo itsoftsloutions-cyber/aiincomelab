@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-19T23:33:48.789Z",
-      "event": "published",
-      "slug": "best-ai-tools-for-passive-income-in-2026-2026-10-19",
-      "title": "Best AI Tools for Passive Income in 2026: Updated Guide for 2026",
-      "date": "2026-10-19",
-      "cursor": 877
-    },
-    {
       "at": "2026-10-20T04:40:13.427Z",
       "event": "published",
       "slug": "how-to-make-money-with-chatgpt-10-proven-methods-2026-10-20",
@@ -1599,6 +1591,14 @@
       "title": "AI Affiliate Marketing: A Beginner's Playbook: Updated Guide for 2026",
       "date": "2026-12-24",
       "cursor": 1076
+    },
+    {
+      "at": "2026-12-25T05:48:23.460Z",
+      "event": "published",
+      "slug": "chatgpt-vs-claude-vs-gemini-which-ai-is-best-for-making-money-2026-12-25",
+      "title": "ChatGPT vs Claude vs Gemini: Which AI Is Best for Making Money: Updated Guide for 2026",
+      "date": "2026-12-25",
+      "cursor": 1077
     }
   ]
 }
