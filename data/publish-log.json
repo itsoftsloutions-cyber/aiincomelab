@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-21T23:13:26.757Z",
-      "event": "published",
-      "slug": "jasper-ai-review-2026-is-it-worth-the-price-for-bloggers-2026-10-21",
-      "title": "Jasper AI Review 2026: Is It Worth the Price for Bloggers?: Updated Guide for 2026",
-      "date": "2026-10-21",
-      "cursor": 886
-    },
-    {
       "at": "2026-10-22T04:33:06.557Z",
       "event": "published",
       "slug": "how-to-make-money-with-ai-on-fiverr-in-2026-2026-10-22",
@@ -1599,6 +1591,14 @@
       "title": "Midjourney for Beginners: Create and Sell AI Art: Updated Guide for 2026",
       "date": "2026-12-27",
       "cursor": 1085
+    },
+    {
+      "at": "2026-12-27T13:01:12.756Z",
+      "event": "published",
+      "slug": "email-marketing-with-ai-build-a-list-and-earn-1-per-subscriber-2026-12-27",
+      "title": "Email Marketing with AI: Build a List and Earn $1 Per Subscriber: Updated Guide for 2026",
+      "date": "2026-12-27",
+      "cursor": 1086
     }
   ]
 }
