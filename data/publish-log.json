@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-21T18:33:21.945Z",
-      "event": "published",
-      "slug": "how-to-build-a-niche-website-that-earns-000-month-2026-10-21",
-      "title": "How to Build a Niche Website That Earns ,000/Month: Updated Guide for 2026",
-      "date": "2026-10-21",
-      "cursor": 885
-    },
-    {
       "at": "2026-10-21T23:13:26.757Z",
       "event": "published",
       "slug": "jasper-ai-review-2026-is-it-worth-the-price-for-bloggers-2026-10-21",
@@ -1599,6 +1591,14 @@
       "title": "AI Freelancing: How to Charge $50-$150/Hour Using AI Tools: Updated Guide for 2026",
       "date": "2026-12-26",
       "cursor": 1084
+    },
+    {
+      "at": "2026-12-27T05:31:33.188Z",
+      "event": "published",
+      "slug": "midjourney-for-beginners-create-and-sell-ai-art-2026-12-27",
+      "title": "Midjourney for Beginners: Create and Sell AI Art: Updated Guide for 2026",
+      "date": "2026-12-27",
+      "cursor": 1085
     }
   ]
 }
