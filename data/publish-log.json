@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-23T23:04:49.963Z",
-      "event": "published",
-      "slug": "how-to-automate-your-blog-with-ai-publish-without-burnout-2026-10-23",
-      "title": "How to Automate Your Blog With AI: Publish Without Burnout: Updated Guide for 2026",
-      "date": "2026-10-23",
-      "cursor": 895
-    },
-    {
       "at": "2026-10-24T04:27:30.377Z",
       "event": "published",
       "slug": "best-ai-tools-for-students-study-smarter-not-harder-2026-10-24",
@@ -1599,6 +1591,14 @@
       "title": "Dropshipping with AI: Automate Your Store and Scale Faster: Updated Guide for 2026",
       "date": "2026-12-29",
       "cursor": 1094
+    },
+    {
+      "at": "2026-12-30T06:04:17.074Z",
+      "event": "published",
+      "slug": "best-ai-chatbots-for-business-in-2026-ranked-and-reviewed-2026-12-30",
+      "title": "Best AI Chatbots for Business in 2026 (Ranked and Reviewed): Updated Guide for 2026",
+      "date": "2026-12-30",
+      "cursor": 1095
     }
   ]
 }
