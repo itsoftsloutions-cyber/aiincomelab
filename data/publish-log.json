@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-24T18:44:40.911Z",
-      "event": "published",
-      "slug": "notion-ai-vs-chatgpt-which-is-better-for-productivity-2026-10-24",
-      "title": "Notion AI vs ChatGPT: Which Is Better for Productivity?: Updated Guide for 2026",
-      "date": "2026-10-24",
-      "cursor": 899
-    },
-    {
       "at": "2026-10-24T22:25:20.591Z",
       "event": "published",
       "slug": "how-to-start-a-podcast-with-ai-launch-in-one-weekend-2026-10-24",
@@ -1599,6 +1591,14 @@
       "title": "Canva AI Features: How to Design Like a Pro for Free: Updated Guide for 2026",
       "date": "2026-12-31",
       "cursor": 1098
+    },
+    {
+      "at": "2026-12-31T12:09:43.456Z",
+      "event": "published",
+      "slug": "how-to-automate-your-blog-with-ai-publish-without-burnout-2026-12-31",
+      "title": "How to Automate Your Blog With AI: Publish Without Burnout: Updated Guide for 2026",
+      "date": "2026-12-31",
+      "cursor": 1099
     }
   ]
 }
