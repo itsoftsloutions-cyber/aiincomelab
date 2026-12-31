@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-24T22:25:20.591Z",
-      "event": "published",
-      "slug": "how-to-start-a-podcast-with-ai-launch-in-one-weekend-2026-10-24",
-      "title": "How to Start a Podcast with AI: Launch in One Weekend: Updated Guide for 2026",
-      "date": "2026-10-24",
-      "cursor": 900
-    },
-    {
       "at": "2026-10-25T04:31:27.249Z",
       "event": "published",
       "slug": "ai-for-real-estate-tools-that-save-agents-10-hours-per-week-2026-10-25",
@@ -1599,6 +1591,14 @@
       "title": "How to Automate Your Blog With AI: Publish Without Burnout: Updated Guide for 2026",
       "date": "2026-12-31",
       "cursor": 1099
+    },
+    {
+      "at": "2026-12-31T20:53:24.772Z",
+      "event": "published",
+      "slug": "best-ai-tools-for-students-study-smarter-not-harder-2026-12-31",
+      "title": "Best AI Tools for Students: Study Smarter, Not Harder: Updated Guide for 2026",
+      "date": "2026-12-31",
+      "cursor": 1100
     }
   ]
 }
