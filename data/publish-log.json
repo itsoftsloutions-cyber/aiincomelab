@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-25T11:15:56.682Z",
-      "event": "published",
-      "slug": "top-10-ai-side-hustles-you-can-start-this-weekend-2026-10-25",
-      "title": "Top 10 AI Side Hustles You Can Start This Weekend: Updated Guide for 2026",
-      "date": "2026-10-25",
-      "cursor": 902
-    },
-    {
       "at": "2026-10-25T16:05:06.441Z",
       "event": "published",
       "slug": "google-search-console-for-bloggers-the-complete-guide-2026-10-25",
@@ -1599,6 +1591,14 @@
       "title": "How to Make  Per Day Online with No Investment: Updated Guide for 2027",
       "date": "2027-01-01",
       "cursor": 1101
+    },
+    {
+      "at": "2027-01-01T12:39:31.445Z",
+      "event": "published",
+      "slug": "ai-resume-builder-get-more-interviews-with-ai-optimized-cvs-2027-01-01",
+      "title": "AI Resume Builder: Get More Interviews with AI-Optimized CVs: Updated Guide for 2027",
+      "date": "2027-01-01",
+      "cursor": 1102
     }
   ]
 }
