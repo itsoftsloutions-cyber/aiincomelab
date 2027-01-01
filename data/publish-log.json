@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-25T04:31:27.249Z",
-      "event": "published",
-      "slug": "ai-for-real-estate-tools-that-save-agents-10-hours-per-week-2026-10-25",
-      "title": "AI for Real Estate: Tools That Save Agents 10 Hours Per Week: Updated Guide for 2026",
-      "date": "2026-10-25",
-      "cursor": 901
-    },
-    {
       "at": "2026-10-25T11:15:56.682Z",
       "event": "published",
       "slug": "top-10-ai-side-hustles-you-can-start-this-weekend-2026-10-25",
@@ -1599,6 +1591,14 @@
       "title": "Best AI Tools for Students: Study Smarter, Not Harder: Updated Guide for 2026",
       "date": "2026-12-31",
       "cursor": 1100
+    },
+    {
+      "at": "2027-01-01T02:40:09.026Z",
+      "event": "published",
+      "slug": "how-to-make-per-day-online-with-no-investment-2027-01-01",
+      "title": "How to Make  Per Day Online with No Investment: Updated Guide for 2027",
+      "date": "2027-01-01",
+      "cursor": 1101
     }
   ]
 }
