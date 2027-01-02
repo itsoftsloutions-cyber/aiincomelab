@@ -1,14 +1,6 @@
 {
   "events": [
     {
-      "at": "2026-10-25T22:30:06.028Z",
-      "event": "published",
-      "slug": "ai-for-e-commerce-boost-sales-by-30-with-these-tools-2026-10-25",
-      "title": "AI for E-commerce: Boost Sales by 30% with These Tools: Updated Guide for 2026",
-      "date": "2026-10-25",
-      "cursor": 905
-    },
-    {
       "at": "2026-10-26T04:36:28.079Z",
       "event": "published",
       "slug": "how-to-build-a-personal-brand-online-using-ai-2026-10-26",
@@ -1599,6 +1591,14 @@
       "title": "How to Start a Podcast with AI: Launch in One Weekend: Updated Guide for 2027",
       "date": "2027-01-02",
       "cursor": 1104
+    },
+    {
+      "at": "2027-01-02T11:20:54.407Z",
+      "event": "published",
+      "slug": "ai-for-real-estate-tools-that-save-agents-10-hours-per-week-2027-01-02",
+      "title": "AI for Real Estate: Tools That Save Agents 10 Hours Per Week: Updated Guide for 2027",
+      "date": "2027-01-02",
+      "cursor": 1105
     }
   ]
 }
